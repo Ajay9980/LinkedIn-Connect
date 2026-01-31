@@ -69,6 +69,7 @@ The script will start automatically.
 
 ### ✅ Manual Stop (Recommended)
 In the Console, type:
+
 ```js
 stopAutoConnect()
 ✅ Immediate Stop
